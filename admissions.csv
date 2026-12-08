@@ -1,0 +1,26 @@
+patient_id,age,diagnosis,ward,admit_date,discharge_date
+P301,45,Hypertension,General,20-05-2026,24-05-2026
+P302,62,Cardiac Arrest,ICU,21-05-2026,30-05-2026
+P303,29,Fracture,Orthopedic,22-05-2026,23-05-2026
+P304,70,Pneumonia,General,22-05-2026,
+P305,38,Diabetes,General,23-05-2026,25-05-2026
+P306,54,Hypertension,General,24-05-2026,28-05-2026
+P307,46,Asthma,Pulmonary,24-05-2026,26-05-2026
+P308,33,Fracture,Orthopedic,25-05-2026,29-05-2026
+P309,67,Cardiac Arrest,ICU,25-05-2026,
+P310,51,Diabetes,General,26-05-2026,30-05-2026
+P311,28,Migraine,Neurology,26-05-2026,27-05-2026
+P312,74,Pneumonia,General,27-05-2026,02-06-2026
+P313,59,Hypertension,General,27-05-2026,31-05-2026
+P314,41,Kidney Stone,Urology,28-05-2026,30-05-2026
+P315,36,Diabetes,General,28-05-2026,
+P316,63,Cardiac Arrest,ICU,29-05-2026,05-06-2026
+P317,22,Fracture,Orthopedic,29-05-2026,01-06-2026
+P318,48,Asthma,Pulmonary,30-05-2026,01-06-2026
+P319,55,Hypertension,General,30-05-2026,03-06-2026
+P320,31,Migraine,Neurology,31-05-2026,01-06-2026
+P301,69,Pneumonia,General,01-06-2026,
+P302,43,Diabetes,General,01-06-2026,04-06-2026
+P305,57,Kidney Stone,Urology,02-06-2026,05-06-2026
+P303,26,Fracture,Orthopedic,02-06-2026,06-06-2026
+P301,61,Hypertension,General,03-06-2026,07-06-2026

@@ -1,0 +1,26 @@
+test_id,patient_id,test_name,result_value,reference_min,reference_max
+L701,P301,Blood Pressure (systolic),150,90,120
+L702,P302,Troponin,0.8,0,0.04
+L703,P303,Hemoglobin,13.5,12,16
+L704,P305,Blood Sugar (fasting),180,70,100
+L705,P301,Cholesterol,190,125,200
+L706,P304,Hemoglobin,11.2,12,16
+L707,P306,Blood Pressure (systolic),145,90,120
+L708,P307,Blood Sugar (fasting),95,70,100
+L709,P308,Hemoglobin,13.5,12,16
+L710,P309,Troponin,0.12,0,0.04
+L711,P310,Cholesterol,210,125,200
+L712,P311,Blood Pressure (systolic),118,90,120
+L713,P312,Hemoglobin,10.8,12,16
+L714,P313,Blood Sugar (fasting),105,70,100
+L715,P314,Creatinine,1.1,0.6,1.3
+L716,P315,Cholesterol,190,125,200
+L717,P316,Troponin,0.8,0,0.04
+L718,P317,Hemoglobin,14.2,12,16
+L719,P318,Blood Pressure (systolic),150,90,120
+L720,P319,Blood Sugar (fasting),,70,100
+L701,P301,Creatinine,1.4,0.6,1.3
+L702,P302,Hemoglobin,,12,16
+L705,P305,Cholesterol,205,125,200
+L703,P301,Blood Pressure (systolic),132,90,120
+L701,P303,Blood Sugar (fasting),88,70,100
